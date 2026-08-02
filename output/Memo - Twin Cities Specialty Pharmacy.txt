@@ -1,0 +1,42 @@
+BUSINESS DEVELOPMENT MEMO
+Prospect: Twin Cities Specialty Pharmacy
+Meeting Date: July 28, 2026
+Prepared: August 1, 2026
+
+MEETING AND OPPORTUNITY
+Twin Cities Specialty Pharmacy is evaluating RxFlow to improve prescription tracking and communication between pharmacy staff and patient-support teams, but any pilot is gated on a full vendor-security review.
+
+WHAT HAPPENED
+Rebecca Moore (VP of Operations) said the organization has grown quickly and employees now rely on manual status updates to determine whether prescriptions are waiting for insurance approval, clinical review, dispensing, or shipment. Hannah Kim (Patient Services Director) said improved tracking could reduce patient calls and prevent cases from being overlooked. Anthony Brooks (Information Security Manager) emphasized that any new platform would handle sensitive patient and prescription data and asked detailed questions about encryption, access controls, audit logs, vendor access, and whether RxFlow uses outside cloud-service providers. He said the company recently increased its review requirements for technology vendors following several healthcare cybersecurity incidents reported in the industry, and would not support a pilot until he reviewed RxFlow's security documentation and data-handling practices. Logan agreed to provide a security overview, data-flow diagram, and explanation of user-access controls; Anthony would send the organization's vendor-security questionnaire. Rebecca remained interested in a pilot but said the security review must happen first; no pilot date was selected.
+
+CLIENT CONCERN
+Anthony's security and compliance review is the primary gate: he needs documented answers on encryption, access controls, audit logging, vendor access, and cloud subprocessors before any pilot can proceed, driven by the company's recently tightened vendor-review requirements.
+
+RELEVANT MARKET SIGNAL
+- "Healthcare Report Highlights Growing Vendor Risk and Lack of Cyberattack Readiness" (The HIPAA Journal, author Steve Alder, reporting on Omega Systems' 2026 Healthcare IT Landscape Report; June 25, 2026): 85% of surveyed healthcare practices had a vendor-related disruption in the past year and 24% had a vendor breach directly affect them, yet 70% still say they are confident in vendor security without actively verifying it. A forthcoming HIPAA Security Rule update will require annual reverification of business associates' cybersecurity.
+- "Health IT vendor breach exposes 442,000 patients' data" (Becker's Hospital Review, author Giles Bruce; July 27, 2026): Unlimited Technology Systems, a practice-management/revenue-cycle software vendor, disclosed a breach affecting 442,000+ patients from an October 2025 hack; notification did not go out until July 2026, nine months later.
+- "Healthcare Vendor Questionnaire Template: Essential Questions for HIPAA, Security, and Risk Management" (Accountable, Inc., author Kevin Henry; June 3, 2026): maps standard healthcare vendor due-diligence categories — governance, access/identity management (MFA, RBAC), encryption in transit/at rest with key management, subprocessor inventory, incident response, BCP/DR — and expected evidence such as a signed BAA, SOC 2 Type II, and HITRUST certification.
+
+MEETING-TO-MARKET CONNECTION
+The HIPAA Journal report describes almost word-for-word the industry trend Anthony referenced when explaining the company's tightened vendor review requirements following healthcare cybersecurity incidents. The Becker's Hospital Review story is a concrete, recent, named example of exactly the scenario Anthony is guarding against — a third-party software vendor exposing patient data, with a nine-month notification gap that drew criticism. The Accountable, Inc. questionnaire guide previews what Anthony's actual vendor-security questionnaire will likely contain, matching his stated categories (encryption, access controls, audit logs, vendor access, cloud providers) almost item for item.
+
+RECOMMENDED FOLLOW-UP
+Have the security overview proactively address the incoming annual-reverification requirement, not just a one-time review, signaling that RxFlow already treats vendor security as ongoing. State RxFlow's own breach-notification-timeline commitment up front, given the scrutiny the nine-month gap in the Becker's Hospital Review story drew. Pre-build the security documentation packet against the Accountable, Inc. categories (BAA, SOC 2/HITRUST evidence, subprocessor list, key-management details, incident response plan) before Anthony's questionnaire arrives.
+
+OWNER
+Logan Nelson (RxFlow) — provide the security overview, data-flow diagram, and user-access-control explanation. Anthony Brooks (Twin Cities) — send the vendor-security questionnaire.
+
+TIMELINE
+Not specified in the meeting note — human confirmation required. No pilot date was selected, and the pilot is explicitly gated on the security review happening first.
+
+RISKS AND UNCERTAINTIES
+The pilot cannot proceed until Anthony completes and is satisfied by the security review — this is a stated hard gate, not a soft preference. If RxFlow's documentation doesn't fully match Anthony's questionnaire categories, or lacks BAA/SOC 2/HITRUST evidence, the deal is likely to stall. No pilot date is set.
+
+SOURCES
+- Meeting note: Meeting 4 - TwinCities.rtf
+- Research: Research 4 - Twin Cities Specialty.txt — "Healthcare Report Highlights Growing Vendor Risk and Lack of Cyberattack Readiness", The HIPAA Journal (author: Steve Alder), https://www.hipaajournal.com/2026-healthcare-landscape-report-vendor-risk-cyberattack-readiness/, June 25, 2026
+- Research: Research 4 - Twin Cities Specialty.txt — "Health IT vendor breach exposes 442,000 patients' data", Becker's Hospital Review (author: Giles Bruce), https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/health-it-vendor-breach-exposes-442000-patients-data/, July 27, 2026
+- Research: Research 4 - Twin Cities Specialty.txt — "Healthcare Vendor Questionnaire Template: Essential Questions for HIPAA, Security, and Risk Management", Accountable, Inc. (author: Kevin Henry), https://www.accountablehq.com/post/healthcare-vendor-questionnaire-template-essential-questions-for-hipaa-security-and-risk-management, June 3, 2026
+
+HUMAN REVIEW REQUIRED
+This memo was generated automatically from the meeting note and matched research summary and has not been reviewed by a human. Confirm accuracy before sending externally or acting on it. No pilot date is confirmed, and the deal is gated on a security review that has not yet occurred — a human should track that review to completion before assuming this pilot will proceed on any particular schedule.

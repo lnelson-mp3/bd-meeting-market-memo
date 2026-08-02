@@ -1,0 +1,21 @@
+Meeting: NorthStar Health Pharmacy BD Meeting (July 21, 2026)
+
+Source 1
+- Search Query Used: Integration methods for adding monitoring middleware to pharmacy fulfillment automation without replacing existing hardware
+- Title: Automated Pharmacy Fulfillment
+- Publisher: ATS Life Sciences
+- Publication Date: Not stated (vendor solutions page)
+- URL: https://www.atslifesciences.com/segments-we-serve/pharmacies-laboratories/automated-pharmacies/
+- Summary: Describes an "open architecture" middleware layer that connects to existing ERP systems and PLCs without requiring hardware replacement, providing real-time visibility plus fault and downtime reporting.
+- Connection to the Meeting: Directly answers Jordan's question about whether RxFlow could work alongside NorthStar's existing equipment rather than replacing it — proof that a monitoring layer can sit on top of existing automation.
+- Recommended Follow-Up Impact: Frame the integration overview as an "overlay" architecture, not a hardware swap, and lead with the fault/downtime-reporting capability since that is the exact visibility gap Maya described.
+
+Source 2
+- Search Query Used: Phased rollout minimize downtime installing new software on active pharmacy automation line
+- Title: Build a Phased Automation Roadmap To Avoid Costly Downtime
+- Publisher: Magnum Systems Inc. (author: Debbie McKinnon)
+- Publication Date: April 9, 2026
+- URL: https://magnumsystems.com/2026/04/how-to-build-a-phased-automation-roadmap-when-downtime-is-not-an-option/
+- Summary: Lays out a five-phase model for adding automation without stopping production: assess, prioritize by impact/risk, design for integration, pilot on one line while tracking uptime/error rate/labor hours, then scale — with installs scheduled inside planned maintenance windows.
+- Connection to the Meeting: Speaks directly to Maya's concern that installing another platform could temporarily increase downtime, and gives a concrete structure for the one-line pilot NorthStar already proposed.
+- Recommended Follow-Up Impact: Build the sample pilot plan around this phase structure, and explicitly propose installing during a scheduled maintenance window rather than live production hours — a specific, answerable commitment to Maya's downtime concern rather than a vague reassurance.

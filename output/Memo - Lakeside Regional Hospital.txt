@@ -1,0 +1,40 @@
+BUSINESS DEVELOPMENT MEMO
+Prospect: Lakeside Regional Hospital
+Meeting Date: July 23, 2026
+Prepared: August 1, 2026
+
+MEETING AND OPPORTUNITY
+Lakeside Regional Hospital is considering RxFlow's pharmacy workflow software as part of a larger effort to modernize its inpatient pharmacy, replacing a fragmented multi-application setup with a unified dashboard.
+
+WHAT HAPPENED
+Dr. Erica Simmons (Chief Pharmacy Officer) said staff currently switch between several applications to track prescriptions, inventory, and exceptions, and believes a unified dashboard could improve visibility and reduce wasted staff time. Daniel Ruiz (Finance Director) raised cost as his main concern — whether financial benefits justify licensing and implementation expenses, especially since the hospital recently completed another large technology project — and requested clearer estimates of labor savings and implementation cost. Priya Patel (Training and Compliance Manager) was concerned about training, citing confusion from a past rollout where too many employees were trained at once before workflows were fully tested; she asked whether RxFlow could support phased implementation and role-specific training. The meeting ended with interest in a smaller pilot rather than a hospital-wide rollout. Logan agreed to prepare a preliminary ROI model and a phased training outline; Daniel would review the assumptions, and Priya would identify a possible pilot team.
+
+CLIENT CONCERN
+Two concerns: (1) Daniel needs a clear, credible cost/labor-savings justification before he'll support the purchase; (2) Priya needs a phased, role-specific training plan rather than a repeat of the all-at-once rollout that caused confusion previously.
+
+RELEVANT MARKET SIGNAL
+- "Clinical and economic impact of digital dashboards on hospital inpatient care: a systematic review" (JAMIA Open / Oxford Academic; Coiera et al., August 2025): a 70-study review found hospital dashboards associated with reduced costs in 29 of 34 economic findings and reduced length-of-stay in 28 of 43 findings, with no increase in mortality across the majority of studies.
+- "A Guide to Switching Pharmacy Software Without Disrupting Your Business" (Masirat Technology, author Minaz Noori; published November 12, 2025, updated April 22, 2026): recommends role-specific training tracks and a staged feature rollout — core transactions in weeks 1-2, reporting in weeks 3-4, advanced features from month 2 onward.
+
+MEETING-TO-MARKET CONNECTION
+The JAMIA Open systematic review gives Daniel independent, peer-reviewed evidence to weigh against RxFlow's own ROI claims — directly relevant given his skepticism after Lakeside's recent costly technology project. The Masirat Technology guide matches Priya's request for phased implementation and role-specific training almost exactly.
+
+RECOMMENDED FOLLOW-UP
+Build the preliminary ROI model citing the JAMIA Open review as third-party validation, but present a realistic range rather than best-case numbers — a meaningful minority of the reviewed studies showed no cost or length-of-stay improvement, and glossing over that would undercut credibility with a finance stakeholder. Structure the phased training outline using the Masirat week-by-week cadence, explicitly contrasting it with the "everyone trained at once" approach that caused confusion in Lakeside's prior rollout.
+
+OWNER
+Logan Nelson (RxFlow) — prepare the ROI model and phased training outline. Daniel Ruiz (Lakeside) — review the ROI assumptions. Priya Patel (Lakeside) — identify a possible pilot team.
+
+TIMELINE
+Not specified in the meeting note — human confirmation required. The note states no exact decision date was established.
+
+RISKS AND UNCERTAINTIES
+Daniel's cost skepticism is heightened by a recent large technology project at Lakeside, so any ROI figures will face close scrutiny. Priya's concern stems from a specific past incident, so a training plan that doesn't clearly break from the "all at once" pattern risks losing her support. No decision date or pilot team is set yet.
+
+SOURCES
+- Meeting note: Meeting 2 - Lakeside.rtf
+- Research: Research 2 - Lakeside.txt — "Clinical and economic impact of digital dashboards on hospital inpatient care: a systematic review", JAMIA Open (Oxford Academic; authors Coiera et al.), https://academic.oup.com/jamiaopen/article/8/4/ooaf078/8214040, August 2025 (Vol. 8, Issue 4)
+- Research: Research 2 - Lakeside.txt — "A Guide to Switching Pharmacy Software Without Disrupting Your Business", Masirat Technology (author: Minaz Noori), https://masirat.com/pharmacy-software-implementation-guide-switching-without-disruption/, Published November 12, 2025; updated April 22, 2026
+
+HUMAN REVIEW REQUIRED
+This memo was generated automatically from the meeting note and matched research summary and has not been reviewed by a human. Confirm accuracy before sending externally or acting on it. No decision date exists yet — a human should set or confirm a follow-up timeline before this is treated as a deadline.

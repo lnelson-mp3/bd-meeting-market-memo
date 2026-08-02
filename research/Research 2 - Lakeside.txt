@@ -1,0 +1,21 @@
+Meeting: Lakeside Regional Hospital BD Meeting (July 23, 2026)
+
+Source 1
+- Search Query Used: Benchmark labor-time savings from consolidating pharmacy tracking applications into one dashboard in inpatient hospital settings
+- Title: Clinical and economic impact of digital dashboards on hospital inpatient care: a systematic review
+- Publisher: JAMIA Open (Oxford Academic); authors Coiera et al.
+- Publication Date: August 2025 (Vol. 8, Issue 4)
+- URL: https://academic.oup.com/jamiaopen/article/8/4/ooaf078/8214040
+- Summary: A 70-study systematic review found hospital dashboards associated with reduced costs in 29 of 34 economic findings and reduced length-of-stay in 28 of 43 findings, with no increase in mortality across the majority of studies.
+- Connection to the Meeting: Provides independent, peer-reviewed evidence Daniel can weigh against RxFlow's own claims — relevant precisely because he is skeptical after Lakeside's recent costly technology project.
+- Recommended Follow-Up Impact: Cite this review in the ROI model as third-party validation, but present a realistic range rather than best-case numbers — a meaningful minority of studies showed no cost or length-of-stay improvement, and glossing over that would undercut credibility with a finance stakeholder.
+
+Source 2
+- Search Query Used: Phased role-specific training rollout hospital pharmacy software implementation
+- Title: A Guide to Switching Pharmacy Software Without Disrupting Your Business
+- Publisher: Masirat Technology (author: Minaz Noori)
+- Publication Date: Published November 12, 2025; updated April 22, 2026
+- URL: https://masirat.com/pharmacy-software-implementation-guide-switching-without-disruption/
+- Summary: Recommends role-specific training tracks (cashier/pharmacist/inventory/manager) and a staged feature rollout — core transactions in weeks 1-2, reporting in weeks 3-4, advanced features from month 2 onward.
+- Connection to the Meeting: Matches Priya's request for a phased implementation and role-specific training almost exactly.
+- Recommended Follow-Up Impact: Structure the phased training outline Logan promised using this week-by-week cadence, explicitly contrasting it with the "everyone trained at once" approach that caused confusion in Lakeside's prior rollout.

@@ -1,0 +1,31 @@
+Meeting: Twin Cities Specialty Pharmacy BD Meeting (July 28, 2026)
+
+Source 1
+- Search Query Used: Recent healthcare or pharmacy vendor data breaches that prompted stricter vendor-security review requirements
+- Title: Healthcare Report Highlights Growing Vendor Risk and Lack of Cyberattack Readiness
+- Publisher: The HIPAA Journal (author: Steve Alder), reporting on Omega Systems' 2026 Healthcare IT Landscape Report
+- Publication Date: June 25, 2026
+- URL: https://www.hipaajournal.com/2026-healthcare-landscape-report-vendor-risk-cyberattack-readiness/
+- Summary: 85% of surveyed healthcare practices had a vendor-related disruption in the past year and 24% had a vendor breach directly affect them, yet 70% still say they are confident in vendor security without actively verifying it. A forthcoming HIPAA Security Rule update will require annual reverification of business associates' cybersecurity.
+- Connection to the Meeting: This is the industry trend Anthony referenced almost word-for-word when he said the company recently increased its review requirements for technology vendors following several healthcare cybersecurity incidents.
+- Recommended Follow-Up Impact: Have RxFlow's security overview proactively address the incoming annual-reverification requirement, not just a one-time review, signaling that RxFlow already treats vendor security as ongoing.
+
+Source 2
+- Search Query Used: Healthcare or pharmacy vendor data breach 2025 2026 stricter vendor security review requirements
+- Title: Health IT vendor breach exposes 442,000 patients' data
+- Publisher: Becker's Hospital Review (author: Giles Bruce)
+- Publication Date: July 27, 2026
+- URL: https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/health-it-vendor-breach-exposes-442000-patients-data/
+- Summary: Unlimited Technology Systems, a practice-management/revenue-cycle software vendor, disclosed a breach affecting 442,000+ patients from an October 2025 hack; notification did not go out until July 2026, nine months later. Illustrates how one software vendor's incident cascades across many unrelated healthcare clients.
+- Connection to the Meeting: A concrete, recent, named example of exactly the scenario Anthony is guarding against — a third-party software vendor exposing patient data.
+- Recommended Follow-Up Impact: Expect Anthony's questionnaire to scrutinize breach-notification timelines specifically, given the criticism this case's nine-month gap drew; RxFlow's security packet should state its own notification-timeline commitment up front.
+
+Source 3
+- Search Query Used: Standard vendor-security questionnaire categories for healthcare SaaS: encryption, access controls, audit logging, cloud subprocessor disclosure
+- Title: Healthcare Vendor Questionnaire Template: Essential Questions for HIPAA, Security, and Risk Management
+- Publisher: Accountable, Inc. (author: Kevin Henry)
+- Publication Date: June 3, 2026
+- URL: https://www.accountablehq.com/post/healthcare-vendor-questionnaire-template-essential-questions-for-hipaa-security-and-risk-management
+- Summary: Maps standard healthcare vendor due-diligence categories — governance, access/identity management (MFA, RBAC), encryption in transit/at rest with key management, subprocessor inventory, incident response, BCP/DR — and expected evidence such as a signed BAA, SOC 2 Type II, and HITRUST certification.
+- Connection to the Meeting: Effectively previews what Anthony's actual vendor-security questionnaire will contain — it matches his stated categories (encryption, access controls, audit logs, vendor access, cloud providers) almost item for item.
+- Recommended Follow-Up Impact: Pre-build RxFlow's security documentation packet against these exact categories (BAA, SOC 2/HITRUST evidence, subprocessor list, key-management details, incident response plan) before Anthony's questionnaire arrives.

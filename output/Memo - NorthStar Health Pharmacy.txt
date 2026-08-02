@@ -1,0 +1,40 @@
+BUSINESS DEVELOPMENT MEMO
+Prospect: NorthStar Health Pharmacy
+Meeting Date: July 21, 2026
+Prepared: August 1, 2026
+
+MEETING AND OPPORTUNITY
+NorthStar Health Pharmacy is evaluating RxFlow's real-time monitoring dashboard and automated exception alerts to address prescription-routing errors and downtime visibility gaps in its central fulfillment pharmacy.
+
+WHAT HAPPENED
+Jordan Lee (Director of Pharmacy Operations) described recent prescription-routing errors that forced the production line to stop for manual reorganizing. Maya Chen (Pharmacy Automation Manager) said the current automation platform gives limited visibility into why routing failures occur — the team usually only learns about a problem after the line stops. She's interested in RxFlow's monitoring dashboard but worried a new install could temporarily add downtime. Jordan asked whether RxFlow could work alongside NorthStar's existing equipment rather than replace it, and wanted evidence from similar pharmacies. The group tentatively agreed RxFlow would provide an integration overview and a sample pilot plan.
+
+CLIENT CONCERN
+Two linked concerns: (1) Jordan wants confirmation RxFlow can integrate alongside existing equipment rather than replace it, plus evidence from comparable pharmacies; (2) Maya is concerned that installing another platform could temporarily increase downtime.
+
+RELEVANT MARKET SIGNAL
+- "Automated Pharmacy Fulfillment" (ATS Life Sciences): describes an "open architecture" middleware layer that connects to existing ERP systems and PLCs without requiring hardware replacement, providing real-time visibility plus fault and downtime reporting.
+- "Build a Phased Automation Roadmap To Avoid Costly Downtime" (Magnum Systems Inc., April 9, 2026): lays out a five-phase model for adding automation without stopping production — assess, prioritize by impact/risk, design for integration, pilot on one line while tracking uptime/error rate/labor hours, then scale — with installs scheduled inside planned maintenance windows.
+
+MEETING-TO-MARKET CONNECTION
+The ATS Life Sciences middleware architecture directly answers Jordan's question about integrating alongside NorthStar's existing equipment rather than replacing it. The Magnum Systems phased-rollout model directly addresses Maya's downtime concern and maps onto the one-line pilot NorthStar already proposed.
+
+RECOMMENDED FOLLOW-UP
+Prepare the integration overview framed as an "overlay" architecture that sits on top of NorthStar's existing automation — not a hardware swap — leading with the fault/downtime-reporting capability, since that is the exact visibility gap Maya described. Build the sample pilot plan around the five-phase structure, and explicitly propose installing during a scheduled maintenance window rather than live production hours.
+
+OWNER
+Logan Nelson (RxFlow) — prepare the integration overview and sample pilot plan. Maya Chen (NorthStar) — identify one production line for a limited pilot.
+
+TIMELINE
+Not formally established. Jordan suggested reconnecting within two weeks of the meeting, but the meeting note explicitly states no formal timeline was approved — human confirmation required before treating this as a firm date.
+
+RISKS AND UNCERTAINTIES
+Maya's downtime concern isn't resolved until the phased/maintenance-window plan is actually presented and accepted. No pilot production line has been selected yet. The "reconnect in two weeks" window is a suggestion, not a commitment.
+
+SOURCES
+- Meeting note: Meeting 1 - Northstar.rtf
+- Research: Research 1 - NorthStar.txt — "Automated Pharmacy Fulfillment", ATS Life Sciences, https://www.atslifesciences.com/segments-we-serve/pharmacies-laboratories/automated-pharmacies/, Publication Date: Not stated (vendor solutions page)
+- Research: Research 1 - NorthStar.txt — "Build a Phased Automation Roadmap To Avoid Costly Downtime", Magnum Systems Inc. (author: Debbie McKinnon), https://magnumsystems.com/2026/04/how-to-build-a-phased-automation-roadmap-when-downtime-is-not-an-option/, April 9, 2026
+
+HUMAN REVIEW REQUIRED
+This memo was generated automatically from the meeting note and matched research summary and has not been reviewed by a human. Confirm accuracy before sending externally or acting on it. The timeline above is unconfirmed — Jordan's "within two weeks" comment was not a formal commitment, so a human should confirm or set an actual follow-up date before this is treated as a deadline.

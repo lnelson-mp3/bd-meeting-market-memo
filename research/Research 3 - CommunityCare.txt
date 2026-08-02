@@ -1,0 +1,21 @@
+Meeting: CommunityCare Clinics BD Meeting (July 25, 2026)
+
+Source 1
+- Search Query Used: National drug shortage data source demand forecasting model clinic inventory
+- Title: Predicting drug shortages using pharmacy data and machine learning
+- Publisher: Health Care Management Science (Springer); authors Pall, Gauthier, Auer, Mowaswes
+- Publication Date: September 2023 (published online March 13, 2023)
+- URL: https://pubmed.ncbi.nlm.nih.gov/36913071/
+- Summary: A published model combining pharmacy sales/utilization data with historical shortage data predicted shortage severity one month in advance with 69% accuracy, without needing manufacturer or supplier inventory data.
+- Connection to the Meeting: Confirms the exact approach Marcus asked about — combining historical demand, current inventory, and shortage information — is a proven, published method rather than a speculative pitch.
+- Recommended Follow-Up Impact: In the shortage-forecasting demo, cite this as evidence the approach works, but set expectations honestly (69% accuracy, not perfect prediction) and position the tool as a risk-prioritization aid — which also sets up the alert-prioritization conversation Sarah wants.
+
+Source 2
+- Search Query Used: Reconciling standardizing inventory data across clinics different procedures before forecasting
+- Title: Healthcare Inventory Management: 6 Best Practices (Guide)
+- Publisher: Blaze Technology, Inc.
+- Publication Date: Last updated February 19, 2026
+- URL: https://www.blaze.tech/post/mastering-healthcare-inventory-management-complete-guide
+- Summary: Identifies standardized naming conventions and centralized data as prerequisites for reliable forecasting; cites a 2023 industry figure of $765 billion in usable hospital inventory discarded due to disorganized, non-standardized tracking.
+- Connection to the Meeting: Directly supports Sarah's concern about whether the system would work with clinics that follow different inventory procedures — standardization is called out industry-wide as the main failure point for cross-site inventory tools.
+- Recommended Follow-Up Impact: Propose a short data-mapping/standardization step for the three pilot clinics as part of the demo scope, rather than assuming their existing, slightly different procedures will simply plug in.
