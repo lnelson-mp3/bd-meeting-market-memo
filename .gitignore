@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / environment
+.env
+
+# OS
+.DS_Store
+
+# Word lock files
+~$*.docx
+
+# Generated memos (regenerable by running batch_process.py)
+output/*.txt
+!output/.gitkeep
