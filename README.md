@@ -1,5 +1,10 @@
 # BD Meeting-to-Market Memo Pipeline
 
+## Project Overview
+
+This project automates business-development follow-up by combining two inputs: business-development meeting notes and market research gathered through live web searches. A custom Claude Code Skill applies the same decision-making process to every meeting, generating a standardized meeting-to-market memo that summarizes the discussion, identifies relevant market signals, and recommends evidence-based follow-up actions.
+
+The project includes a Python batch script that processes multiple meetings in one run, ensuring consistent analysis across all prospects.
 Turns business-development meeting notes and their matched market research
 summaries into completed, structured follow-up memos — in batch.
 
@@ -80,3 +85,8 @@ skill/SKILL.md   The rules and template the memo must follow
 output/          Generated memos (git-ignored, regenerable)
 batch_process.py Batch runner
 ```
+## Limitations
+
+- The generated memos should always be reviewed by a human before they are shared externally or used to guide business decisions.
+- Memo quality depends on the completeness of the meeting notes and the relevance of the supporting research.
+- The Skill is designed to avoid inventing missing information. When a meeting lacks enough detail, it produces a warning instead of unsupported recommendations, as demonstrated in the project's edge-case validation.
